@@ -22,6 +22,7 @@ WarmConnect is a platform designed to connect donors, NGOs, and people in need. 
 - JWT
 - Dockers
 - Netlify
+- AWS SAM CLI
 
 ## Project Structure
 - `frontend/` – Contains the website frontend.
